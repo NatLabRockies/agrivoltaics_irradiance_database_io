@@ -21,7 +21,7 @@ bibtex_bibfiles:
 
 # Information about where the book exists on the web
 repository:
-  url: https://github.com/NREL/agrivoltaics_irradiance_database_io
+  url: https://github.com/NatLabRockies/agrivoltaics_irradiance_database_io
   path_to_book: tutorials  # Optional path to your book, relative to the repository root
   branch: main
 

@@ -4,7 +4,7 @@
 
 ### Jupyter Book
 
-For in depth Tutorials you can run online, see our [jupyter-book](https://nrel.github.io/inspire_openei_access/intro.html)
+For in depth Tutorials you can run online, see our [jupyter-book](https://NatLabRockies.github.io/inspire_openei_access/intro.html)
 Clicking on the rocket-icon on the top allows you to launch the journals on [Google Colaboratory](https://colab.research.google.com/) for interactive mode.
 Just uncomment the first line `pip install ...`  to install the environment on each journal if you follow this mode.
 
@@ -19,7 +19,7 @@ steps:
 1. Clone the repository:
 
    ```
-   git clone https://github.com/NREL/inspire_openei_access.git
+   git clone https://github.com/NatLabRockies/inspire_openei_access.git
    ```
 
 1. Create the environment and install the requirements. The repository includes
