@@ -118,7 +118,7 @@ The data is stored in zarr format on S3 at:
 
 Each setup has its own zarr file named: configuration_{setup:02d}.zarr
 
-System IDs can be found in the metadata file for Available System Information on the [OEDI site](https://data.openei.org/submissions/8568)(Ref [1])</br> or from information on the [Agrivoltaics Shading Tool interactive website](https://openei.org/wiki/InSPIRE)(Ref [2]) 
+System IDs can be found in the metadata file for Available System Information on the [OEDI site](https://data.openei.org/submissions/8568)(Ref [1])</br> or from information on the [Agrivoltaics Shading Tool interactive website](https://openei.org/wiki/InSPIRE/Agrivoltaics_Shading_Tool)(Ref [2]) 
 
 ### Processing
 The Agrivoltaics Shading data will be downloaded as the series of time series files. At this point you can plot ground irradiances for the full year, or use data processing to average or sum by day, month, season, or other metric of interest. 
@@ -126,4 +126,4 @@ The Agrivoltaics Shading data will be downloaded as the series of time series fi
 ## References
 </code>
 [1]:https://data.openei.org/submissions/8568
-[2]:https://openei.org/wiki/InSPIRE
+[2]:https://openei.org/wiki/InSPIRE/Agrivoltaics_Shading_Tool
