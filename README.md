@@ -5,7 +5,7 @@
 ## Overview
 This is a foundational data set for research and deployment of agrivoltaics, which is the co-location of agriculture and solar power plants on the same land. This irradiance and shading dataset can be utilized to determine the suitability of agrivoltaics configurations for a given region and crop-type. The data is hourly, 4x4 km resolution across the contiguous United States and Hawaii. It is calculated from National Solar Radiation Database (NSRDB) sites, using the System Advisor Model (SAM) to simulate the shading patterns for 11 common agrivoltaics configurations. Sunlight availability data for a typical meteorological year (TMY) is reported at 10 locations on the ground between adjacent rows of solar panels, as well as averaged across areas of interest such as the average irradiance in the edge-to-edge open area or across 3-6 planting beds. Other available metrics include the input meteorological data from the NSRDB (e.g. global horizontal irradiance, wind speed, etc.) and estimates for comparing energy and agricultural characteristic across the 11 configurations, including power output per acre or per kW installed capacity and farmable land area per acre.
 
-Data is available through the [OEDI Data Lake](https://data.openei.org/submissions/4568)(Ref [1]). You can also access this data via the InSPIRE Shading Tool at https://openei.org/wiki/InSPIRE/Agrivoltaics_Shading_Tool. This software module allows a user to downlaod data to their local system from the OEDI Data Lake.
+Data is available through the [OEDI Data Lake](https://data.openei.org/submissions/8568)(Ref [1]). You can also access this data via the InSPIRE Shading Tool at https://openei.org/wiki/InSPIRE/Agrivoltaics_Shading_Tool. This software module allows a user to downlaod data to their local system from the OEDI Data Lake.
 
 
 ## Geographic/temporal scope and resolution
@@ -118,12 +118,12 @@ The data is stored in zarr format on S3 at:
 
 Each setup has its own zarr file named: configuration_{setup:02d}.zarr
 
-System IDs can be found in the metadata file for Available System Information on the [OEDI site](https://data.openei.org/submissions/4568)(Ref [1])</br> or from information on the [Agrivoltaics Shading Tool interactive website](https://openei.org/wiki/InSPIRE)(Ref [2]) 
+System IDs can be found in the metadata file for Available System Information on the [OEDI site](https://data.openei.org/submissions/8568)(Ref [1])</br> or from information on the [Agrivoltaics Shading Tool interactive website](https://openei.org/wiki/InSPIRE)(Ref [2]) 
 
 ### Processing
 The Agrivoltaics Shading data will be downloaded as the series of time series files. At this point you can plot ground irradiances for the full year, or use data processing to average or sum by day, month, season, or other metric of interest. 
 
 ## References
 </code>
-[1]:https://data.openei.org/submissions/4568
+[1]:https://data.openei.org/submissions/8568
 [2]:https://openei.org/wiki/InSPIRE
