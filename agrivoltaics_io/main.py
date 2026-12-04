@@ -78,7 +78,7 @@ def concatenateData(state_id, path):
 
 
 # S3 bucket configuration
-S3_BUCKET_PATH = "oedi-data-lake/inspire/agrivoltaics_irradiance/v1.0"
+S3_BUCKET_PATH = "oedi-data-lake/inspire/agrivoltaics_irradiance"
 LOOKUP_TABLE_PATH = f"s3://{S3_BUCKET_PATH}/gid-lat-lon.csv"
 
 
