@@ -10,25 +10,26 @@ Data is available through the [OEDI Data Lake](https://data.openei.org/submissio
 
 ## Geographic/temporal scope and resolution
 
-### Spatial
+### Geographic
 * 4x4 km resolution across the contiguous United States and Hawaii (Alaska is excluded)
-* This data uses NSRDB's system of spatial indeces or grid ID's (GID) for each Coordinate position. The gid-lat-lon.csv file supports the conversion of coordinates to GIDs for easy access of the data. 
+* This data uses NSRDB's system of spatial indices or grid ID's (GID) for each Coordinate position. The gid-lat-lon.csv file supports the conversion of coordinates to GIDs for easy access of the data. 
 
 ### Temporal
-* Hourly data over a single year. 
+* Hourly data over a single year.
+
+### Spatial within a PV array
+* Midpoints of 10 bins between adjacent rows of PV panels 
 
 ## Key tools and datasets used
-This dataset was generated using the National Solar Radiation Database (NSRDB)[https://github.com/openEDI/documentation/blob/main/NSRDB.md] for the which is a serially complete collection of hourly and half-hourly values of meteorological data and the three most common measurements of solar radiation and System Advisor Model (SAM) to simulate the shading patterns for 11 common agrivoltaics configurations.
+This dataset was generated using the National Solar Radiation Database (NSRDB)[https://github.com/openEDI/documentation/blob/main/NSRDB.md] which is a serially complete collection of hourly values of meteorological data and the three most common measurements of solar radiation. The System Advisor Model (SAM) was then used to simulate the shading patterns for 11 common agrivoltaics configurations.
 
 # File structure and information
 
-The data is made available as a series of .zarr files corresponding to each configuration modeled and can be found at s3://nrel-pds-nsrdb/v3/nsrdb_${year}.h5
-
-The variables mentioned above are provided in 2 dimensional time-series arrays with dimensions (time x location). The temporal axis is defined by the time_index dataset, while the positional axis is defined by the meta dataset. The units for the variable data is also provided as an attribute (psm_units).
+The data is made available as a series of .zarr files corresponding to each configuration modeled and can be found at s3://oedi-data-lake/inspire/agrivoltaics_irradiance/configuration_{setup:02d}.zarr
 
 ## File structure
 ```
-├──v1.0  #
+├──agrivoltaics_irradiance/  #
 │  ├──configuration_01.zarr/		
 │  ├──configuration_02.zarr/		
 │  ├──configuration_03.zarr/		
@@ -114,7 +115,7 @@ The tutorials demonstrates three common use cases:
 3. Accessing data for a lat/lon range
 
 The data is stored in zarr format on S3 at:
-    s3://oedi-data-lake/inspire/agrivoltaics_irradiance/v1.0/
+    s3://oedi-data-lake/inspire/agrivoltaics_irradiance/
 
 Each setup has its own zarr file named: configuration_{setup:02d}.zarr
 
